@@ -1,0 +1,27 @@
+{
+  "fills": {
+    "#4c68fc": "gradient:hair",
+    "#fcfcfc": "#f7f0e2"
+  },
+  "layer_fills": {
+    "0": "gradient:hair",
+    "6": "#3d4f76"
+  },
+  "gradients": {
+    "hair": [
+      "#7d94bb",
+      "#5b739e"
+    ]
+  },
+  "strokes": {
+    "#8ce4ff": "#86b6bd"
+  },
+  "filters": {
+    "0": "lift",
+    "1": "fine"
+  },
+  "raster_recolor": {
+    "122": "#3d4f77"
+  },
+  "type_color": "#6f87ad"
+}

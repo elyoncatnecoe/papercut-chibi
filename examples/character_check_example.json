@@ -1,0 +1,29 @@
+{
+  "face_height": 0.9371,
+  "eye": {
+    "lash_width": 0.257,
+    "inner_lash_gap": 0.2718,
+    "outer_lash_margin": 0.0788,
+    "center_y": 0.6829
+  },
+  "mouth": {
+    "center_y": 0.848,
+    "chin_y": 0.9361
+  },
+  "neck": {
+    "visible_height": 0.13
+  },
+  "body": {
+    "height_ratio": 2.3
+  },
+  "shoe": {
+    "foot_width": 0.2388,
+    "width": 0.264
+  },
+  "palette": {
+    "sat_mean": 0.235,
+    "lum_mean": 165.9,
+    "pure_white_share": 0,
+    "pure_black_share": 0
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "harbor": {
+    "label": "雾港蓝 · 象牙纸 · 珊瑚点",
+    "saturation_target": [
+      0.18,
+      0.28
+    ],
+    "colors": {
+      "ink": "#303149",
+      "hair_top": "#7d94bb",
+      "hair_bottom": "#5b739e",
+      "hair_deep": "#50658e",
+      "dress_top": "#5b7099",
+      "dress_bottom": "#465b85",
+      "ivory_top": "#fff9eb",
+      "ivory_bottom": "#f0e1cc",
+      "light_blue": "#cad6e7",
+      "pale_blue": "#dee6f1",
+      "skin_top": "#fbe9dc",
+      "skin_bottom": "#fff2e6",
+      "iris_top": "#7289b4",
+      "iris_bottom": "#546b96",
+      "accent": "#c9737c",
+      "teal": "#86b6bd"
+    }
+  },
+  "berry": {
+    "label": "玫瑰红 · 栗棕 · 墨绿",
+    "saturation_target": [
+      0.22,
+      0.34
+    ],
+    "colors": {
+      "ink": "#44384c",
+      "hair_top": "#9c7472",
+      "hair_bottom": "#765966",
+      "dress_top": "#cf6574",
+      "dress_bottom": "#aa4b63",
+      "ivory_top": "#fffef2",
+      "ivory_bottom": "#f1deca",
+      "light_rose": "#e68184",
+      "pale_blue": "#d8c8b8",
+      "skin_top": "#f9dcd1",
+      "skin_bottom": "#ffe9d9",
+      "iris_top": "#60536c",
+      "iris_bottom": "#ad8790",
+      "accent": "#e3aa59",
+      "teal": "#517570"
+    }
+  },
+  "mint": {
+    "label": "薄荷青 · 奶油 · 蜂蜜",
+    "saturation_target": [
+      0.16,
+      0.26
+    ],
+    "colors": {
+      "ink": "#2f4650",
+      "hair_top": "#8fc7bb",
+      "hair_bottom": "#5da89b",
+      "dress_top": "#5fae9f",
+      "dress_bottom": "#3e8a7e",
+      "ivory_top": "#fffdf3",
+      "ivory_bottom": "#efe5cf",
+      "light_mint": "#c9e8df",
+      "pale_blue": "#dfe9e4",
+      "skin_top": "#fbe7db",
+      "skin_bottom": "#fff2e4",
+      "iris_top": "#4f8e94",
+      "iris_bottom": "#2f6b76",
+      "accent": "#d9a55f",
+      "teal": "#2f6b66"
+    }
+  },
+  "plum": {
+    "label": "暮紫 · 米白 · 暖金",
+    "saturation_target": [
+      0.2,
+      0.3
+    ],
+    "colors": {
+      "ink": "#3b2d60",
+      "hair_top": "#a08cd8",
+      "hair_bottom": "#7c68b8",
+      "dress_top": "#8a73c6",
+      "dress_bottom": "#6953a1",
+      "ivory_top": "#fff8ee",
+      "ivory_bottom": "#efe0cf",
+      "light_lilac": "#d9cdf0",
+      "pale_blue": "#e4def0",
+      "skin_top": "#f9e5df",
+      "skin_bottom": "#fff1e7",
+      "iris_top": "#6e4a96",
+      "iris_bottom": "#a57fd0",
+      "accent": "#e4b45f",
+      "teal": "#6b7fa8"
+    }
+  },
+  "moss": {
+    "label": "苔绿 · 砂纸 · 陶土",
+    "saturation_target": [
+      0.16,
+      0.26
+    ],
+    "colors": {
+      "ink": "#34403a",
+      "hair_top": "#9aa886",
+      "hair_bottom": "#758468",
+      "dress_top": "#8c9d78",
+      "dress_bottom": "#66785a",
+      "ivory_top": "#fbf6e8",
+      "ivory_bottom": "#eadcc5",
+      "light_olive": "#d2d8bc",
+      "pale_blue": "#e4e0d2",
+      "skin_top": "#f8e5d5",
+      "skin_bottom": "#fff1e2",
+      "iris_top": "#6c7d5d",
+      "iris_bottom": "#97a481",
+      "accent": "#c98166",
+      "teal": "#6b8a82"
+    }
+  },
+  "night": {
+    "label": "夜靛 · 月白 · 水青",
+    "saturation_target": [
+      0.2,
+      0.3
+    ],
+    "colors": {
+      "ink": "#2c3048",
+      "hair_top": "#6e7fae",
+      "hair_bottom": "#4e5f8e",
+      "dress_top": "#556795",
+      "dress_bottom": "#3d4d77",
+      "ivory_top": "#fff7e7",
+      "ivory_bottom": "#eee0cb",
+      "light_blue": "#c6d4e6",
+      "pale_blue": "#dde5f1",
+      "skin_top": "#fbe8dc",
+      "skin_bottom": "#fff2e6",
+      "iris_top": "#6d86b2",
+      "iris_bottom": "#506995",
+      "accent": "#e3a06c",
+      "teal": "#7fb3ba"
+    }
+  }
+}
